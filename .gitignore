@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Build output (C, C++, Java)
+*.o
+*.out
+a.out
+*.exe
+*.class
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
